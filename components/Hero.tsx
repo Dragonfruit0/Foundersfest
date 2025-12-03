@@ -9,18 +9,14 @@ const Hero: React.FC = () => {
       <div className="absolute inset-0 opacity-10 pointer-events-none flex flex-wrap content-start justify-center overflow-hidden select-none">
         {Array.from({ length: 20 }).map((_, i) => (
           <span key={i} className="font-serif text-6xl text-brand-yellow m-8 whitespace-nowrap transform -rotate-12">
-            Founders' Fest '25
+            Founder's Fest 2025
           </span>
         ))}
       </div>
 
       <div className="relative z-10 w-full max-w-7xl px-4 flex flex-col items-center">
-        <h2 className="font-serif text-brand-yellow text-4xl md:text-6xl mb-4 italic tracking-wider">
-          Founders' Fest '25
-        </h2>
-        
         <h1 className="font-serif text-white text-7xl md:text-9xl font-bold mb-12 tracking-tight">
-          <span className="text-brand-yellow">Stall</span> Deck
+          Exhibit at <span className="text-brand-yellow">Founders' Fest 2025</span>
         </h1>
 
         <div className="w-full bg-brand-yellow text-brand-black py-4 px-2 mb-12 transform -skew-x-6">
