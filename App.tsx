@@ -9,19 +9,20 @@ import Demographics from './components/Demographics';
 import Speakers from './components/Speakers';
 import Sponsors from './components/Sponsors';
 import Footer from './components/Footer';
+import './styles/fonts.css';
 
 function App() {
   return (
     <div className="antialiased min-h-screen">
       <Hero />
       <About />
-      <Organizer />
+      <Stalls />
       <Impact />
       <Sponsors />
       <Zones />
       <Demographics />
-      <Stalls />
       <Speakers />
+      <Organizer />
       <Footer />
       
       {/* Sticky Call to Action for Mobile */}

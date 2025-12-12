@@ -5,7 +5,7 @@ const Demographics: React.FC = () => {
     <section id="demographics" className="bg-black py-20 text-white relative overflow-hidden">
       <div className="absolute left-0 top-0 bottom-0 bg-brand-yellow w-2 md:w-4"></div>
       <div className="max-w-7xl mx-auto px-6 pl-12">
-        <h2 className="font-serif text-5xl md:text-7xl mb-20">Audience <span className="text-gray-400">@Founders’ Fest</span></h2>
+        <h2 className="font-black-mango text-5xl md:text-7xl mb-20">Audience <span className="text-gray-400">@Founders’ Fest</span></h2>
 
         <div className="flex flex-col lg:flex-row items-center gap-16">
           {/* Concentric Circles Visualization */}

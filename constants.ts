@@ -1,6 +1,6 @@
 import { Users, Lightbulb, Presentation, Handshake, Mic, ShoppingBag, Award, MessageCircle, MapPin, Calendar, Globe, Rocket, Heart, Briefcase, Zap } from 'lucide-react';
 
-export const BOOK_STALL_LINK = "https://wa.me/918712700724?text=I%20want%20to%20book%20my%20stall%20for%20Founder's%20Fest%202025";
+export const BOOK_STALL_LINK = "https://forms.gle/sqQVeYccwVSjZmmV8";
 
 export const NAV_LINKS = [
   { label: 'About', href: '#about' },
@@ -125,26 +125,26 @@ export const SNEAK_PEEK = [
 ];
 
 export const SPEAKERS = [
-  { name: "Jayesh Ranjan", title: "Special Chief Secretary, Government of Telangana" },
-  { name: "V.C. Sajjanar", title: "Commissioner of the Hyderabad City Police" },
-  { name: "Amer Ali Khan", title: "Editor-in-Chief - The Siasat Daily" },
-  { name: "Sumaira Rasool Khan", title: "Advocate & Director, Shadan Medical College" },
-  { name: "Srinivas Rao Mahankali", title: "Former CEO - T-Hub" },
-  { name: "Ajit Rangnekar", title: "Director General of RICH" },
-  { name: "K.M. Fasihuddin", title: "Director, Global Professional Colleges" },
-  { name: "Mohammed Fayaz", title: "Founder, Triumphs of Talent" },
-  { name: "Mohammed Zakiuddin", title: "Regional Director - Sahulat Microfinance Society" },
-  { name: "Dr. Khizer Hussain Junaidy", title: "Founder - Caspian Healthcare" },
-  { name: "Dr. Amreen MD", title: "Consultant pediatrician with Caspian Healthcare" },
-  { name: "Mohammed Sahil Taiyebi", title: "Co-Founder - Bhai ki Chai" },
-  { name: "Mohd Sami Uddin", title: "Co-founded - Country Chicken Co." },
-  { name: "Vikas Katragadda", title: "Co-founder and Operating Partner at NaandiVentures" },
-  { name: "Ayesha Rubina", title: "Chief executive officer - Center for Social Sciences" },
-  { name: "Habib Ali", title: "Founder-CEO, BeAble Health" },
-  { name: "Rumaan Mecci", title: "Sahayata Trust" },
-  { name: "Kiran Maverick", title: "Founder - The August Fest" },
-  { name: "Sadiya Sabera", title: "Chief Executive Officer at The Hacking School" },
-  { name: "Ruhi Sultana", title: "Founder - Urban Silayi" }
+  { name: "Jayesh Ranjan", title: "Special Chief Secretary, Government of Telangana", image: "components/images/speakers/jayesh.png" },
+  { name: "V.C. Sajjanar", title: "Commissioner of the Hyderabad City Police", image: "components/images/speakers/sajjanar.png" },
+  { name: "Amer Ali Khan", title: "Editor-in-Chief - The Siasat Daily", image: "components/images/speakers/amer ali khan.png" },
+  { name: "Sumaira Rasool Khan", title: "Advocate & Director, Shadan Medical College", image: "components/images/speakers/sumaira rasool khan.png" },
+  { name: "Srinivas Rao Mahankali", title: "Former CEO - T-Hub", image: "components/images/speakers/srinivas rao.png" },
+  { name: "Ajit Rangnekar", title: "Director General of RICH", image: "components/images/speakers/ajit rangnekar.png" },
+  { name: "K.M. Fasihuddin", title: "Director, Global Professional Colleges", image: "components/images/speakers/km fasiuddin.png" },
+  { name: "Mohammed Fayaz", title: "Founder, Triumphs of Talent", image: "components/images/speakers/fayaz.png" },
+  { name: "Mohammed Zakiuddin", title: "Regional Director - Sahulat Microfinance Society", image: "components/images/speakers/zakiuddin.png" },
+  { name: "Dr. Khizer Hussain Junaidy", title: "Founder - Caspian Healthcare", image: "components/images/speakers/dr khizer hussain.png" },
+  { name: "Dr. Amreen MD", title: "Consultant pediatrician with Caspian Healthcare", image: "components/images/speakers/dr amreen md.png" },
+  { name: "Mohammed Sahil Taiyebi", title: "Co-Founder - Bhai ki Chai", image: "components/images/speakers/sagil tayebi.png" },
+  { name: "Mohd Sami Uddin", title: "Co-founded - Country Chicken Co.", image: "components/images/speakers/mohd sami uddin.png" },
+  { name: "Vikas Katragadda", title: "Co-founder and Operating Partner at NaandiVentures", image: "components/images/speakers/vikas katragadda.png" },
+  { name: "Ayesha Rubina", title: "Chief executive officer - Center for Social Sciences", image: "components/images/speakers/ayesha rubina.png" },
+  { name: "Habib Ali", title: "Founder-CEO, BeAble Health", image: "components/images/speakers/habib ali.png" },
+  { name: "Rumaan Mecci", title: "Sahayata Trust", image: "components/images/speakers/rumaan mecci.png" },
+  { name: "Kiran Maverick", title: "Founder - The August Fest", image: "components/images/speakers/kiran maverick.png" },
+  { name: "Sadiya Sabera", title: "Chief Executive Officer at The Hacking School", image: "components/images/speakers/sadiya sabera.png" },
+  { name: "Ruhi Sultana", title: "Founder - Urban Silayi", image: "components/images/speakers/ruhi sultana.png" }
 ];
 
 export const ZONES = [

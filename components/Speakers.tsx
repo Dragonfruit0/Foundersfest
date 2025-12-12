@@ -33,6 +33,8 @@ const Speakers: React.FC = () => {
                     <div className="w-2 h-2 rounded-full bg-gray-800 group-hover:bg-brand-yellow transition-colors"></div>
                  </div>
 
+                 <img src={speaker.image} alt={speaker.name} className="w-full h-48 object-cover object-top mb-4" />
+
                  <h3 className="font-serif text-2xl text-gray-100 group-hover:text-brand-yellow transition-colors duration-300 leading-tight mb-6 min-h-[4rem] flex items-center">
                    {speaker.name}
                  </h3>

@@ -55,12 +55,12 @@ const Impact: React.FC = () => {
       {/* Comparison Images */}
       <div className="grid md:grid-cols-2 h-64 md:h-96">
         <img 
-          src="https://picsum.photos/800/600?random=2" 
+          src="./components/images/impact/turn1.png" 
           alt="Fest 2023 Crowd" 
           className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
         />
         <img 
-          src="https://picsum.photos/800/600?random=3" 
+          src="./components/images/impact/turn2.png" 
           alt="Fest 2024 Crowd" 
           className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
         />

@@ -28,7 +28,7 @@ const Stalls: React.FC = () => {
           <div className="md:w-1/2">
             <div className="rounded-lg overflow-hidden border-4 border-white">
               <img 
-                src="https://picsum.photos/800/600?random=1" 
+                src="./components/images/stalls.JPG" 
                 alt="Event Stalls" 
                 className="w-full h-auto object-cover"
               />

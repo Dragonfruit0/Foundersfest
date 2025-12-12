@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'Black Mango';
+  src: url('./fonts/black-mango-regular.ttf') format('truetype');
+  /* Add other font weights and styles if available */
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Black Mango', sans-serif;
+}
+
+.font-black-mango {
+  font-family: 'Black Mango', sans-serif;
+}

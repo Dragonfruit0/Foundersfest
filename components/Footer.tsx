@@ -1,5 +1,7 @@
+
 import React from 'react';
 import { Globe, Mail, Phone, Wallet } from 'lucide-react';
+import footerLogo from './images/fflogo.png';
 
 const Footer: React.FC = () => {
   return (
@@ -11,9 +13,7 @@ const Footer: React.FC = () => {
         
         {/* Logo Area */}
         <div className="mb-12 md:mb-0">
-          <div className="font-serif text-brand-yellow text-6xl md:text-8xl transform -rotate-12">
-            Founders'<br/>Fest '25
-          </div>
+          <img src={footerLogo} alt="Founders' Fest Logo" className="w-80 md:w-96" />
         </div>
 
         {/* Contact Info */}
@@ -43,7 +43,7 @@ const Footer: React.FC = () => {
       </div>
 
       <div className="relative z-10 text-center mt-20 text-gray-600 text-sm">
-        © 2025 Founders' Fest. All rights reserved.
+        © 2025 <span className="font-black-mango">Founders' Fest</span>. All rights reserved.
       </div>
     </footer>
   );

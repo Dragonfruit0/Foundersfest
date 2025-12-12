@@ -13,7 +13,7 @@ const Organizer: React.FC = () => {
           <div className="md:w-1/3 text-center md:text-left">
             <h3 className="text-brand-yellow font-serif text-2xl italic mb-4">Brought to you by,</h3>
             {/* Logo Placeholder */}
-            <div className="text-4xl font-serif mb-2">edventure park</div>
+            <div className="text-4xl font-serif mb-2">Startups @ EdVenture Park</div>
             <div className="w-16 h-1 bg-brand-yellow mb-6 mx-auto md:mx-0"></div>
           </div>
           <div className="md:w-2/3 text-lg md:text-xl text-center md:text-left leading-relaxed">
@@ -118,6 +118,10 @@ const Organizer: React.FC = () => {
           >
             Book your stall now <ArrowRight size={24} />
           </a>
+        </div>
+
+        <div className="text-center mt-12">
+          <p className="text-lg">Brought to you by + Startups @ EdVenture Park</p>
         </div>
       </div>
     </section>

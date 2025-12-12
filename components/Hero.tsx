@@ -1,22 +1,19 @@
 import React from 'react';
 import { Calendar, MapPin, ArrowRight } from 'lucide-react';
 import { BOOK_STALL_LINK } from '../constants';
+import heroImage from './images/hero.png';
 
 const Hero: React.FC = () => {
   return (
-    <div className="relative min-h-screen bg-brand-black flex flex-col items-center justify-center text-center overflow-hidden">
-      {/* Background Text Pattern */}
-      <div className="absolute inset-0 opacity-10 pointer-events-none flex flex-wrap content-start justify-center overflow-hidden select-none">
-        {Array.from({ length: 20 }).map((_, i) => (
-          <span key={i} className="font-serif text-6xl text-brand-yellow m-8 whitespace-nowrap transform -rotate-12">
-            Founder's Fest 2025
-          </span>
-        ))}
-      </div>
+    <div 
+      className="relative min-h-screen bg-brand-black flex flex-col items-center justify-center text-center overflow-hidden bg-cover bg-center"
+      style={{ backgroundImage: `url(${heroImage})` }}
+    >
+      <div className="absolute inset-0 bg-black opacity-30" /> {/* Overlay for readability */}
 
       <div className="relative z-10 w-full max-w-7xl px-4 flex flex-col items-center">
-        <h1 className="font-serif text-white text-7xl md:text-9xl font-bold mb-12 tracking-tight">
-          Exhibit at <span className="text-brand-yellow">Founders' Fest 2025</span>
+        <h1 className="text-white text-7xl md:text-9xl font-bold mb-12 tracking-tight">
+          <div>Exhibit at</div><div className="text-brand-yellow font-black-mango">Founders' Fest 2025</div>
         </h1>
 
         <div className="w-full bg-brand-yellow text-brand-black py-4 px-2 mb-12 transform -skew-x-6">
